@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Sensitive data
+inquiries.json
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
