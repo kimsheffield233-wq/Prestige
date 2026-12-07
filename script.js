@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
       try {
         // Send via Web3Forms (no backend needed)
         const payload = {
-          access_key: 'YOUR_WEB3FORMS_ACCESS_KEY', // ← replace with key from web3forms.com
+          access_key: '7d8ec604-ffb8-485a-992c-2de829d2f288',
           subject: `New Inquiry from ${data.name} — Prestige Media`,
           from_name: 'Prestige Media Website',
           ...data
